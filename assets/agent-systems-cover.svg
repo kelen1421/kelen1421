@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 820" role="img" aria-labelledby="title desc">
+<title id="title">Local agent systems — research architecture</title><desc id="desc">A conceptual architecture grouping separately validated local projects: memory retrieval and screen perception provide context for planning; execution yields observations and receipts for verification and updated task state. It is a design map, not a claim that the whole cross-application pipeline has been integrated.</desc>
+<defs>
+ <radialGradient id="bg" cx=".49" cy=".52" r=".72"><stop stop-color="#153447"/><stop offset="1" stop-color="#081322"/></radialGradient>
+ <radialGradient id="orb"><stop stop-color="#83d6d1" stop-opacity=".47"/><stop offset=".5" stop-color="#297f98" stop-opacity=".19"/><stop offset="1" stop-color="#173646" stop-opacity="0"/></radialGradient>
+ <linearGradient id="line"><stop stop-color="#6b9cbd"/><stop offset="1" stop-color="#90e5d3"/></linearGradient>
+ <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10" fill="none" stroke="#8ddad2" stroke-width="1.35"/></marker>
+ <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" stroke="#94b6d7" stroke-opacity=".023" fill="none"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="820" fill="url(#bg)"/><rect width="1600" height="820" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="84" y="128" font-size="72" font-weight="650" letter-spacing="-2.5" fill="#e8f4ff">Local agent systems</text>
+ <text x="87" y="170" font-size="26" fill="#a2bccc">From memory and perception to verified action.</text>
+ <text x="1516" y="116" font-size="22" fill="#84ccc7" text-anchor="end">Research architecture</text>
+ <!-- flow connections -->
+ <g fill="none" stroke="#8ac9cf" stroke-width="2.3" marker-end="url(#a)">
+ <path d="M337 336C435 336 444 421 547 421"/>
+ <path d="M337 518C435 518 450 421 547 421"/>
+ <path d="M808 421H905"/><path d="M1085 421H1202"/>
+ </g>
+ <path d="M1290 503V620Q1290 658 1250 658H680Q640 658 640 618V554" fill="none" stroke="#75bfb9" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#a)" opacity=".82"/>
+ <text x="958" y="703" font-size="23" fill="#a6d8d4" text-anchor="middle">Feedback &amp; task state</text>
+ <!-- Inbound memory -->
+ <g transform="translate(92 250)">
+ <rect width="245" height="151" rx="16" fill="#12263a" stroke="#46637a"/>
+ <g transform="translate(42 28)" fill="none" stroke="#94c7e6" stroke-width="1.8">
+ <path d="M0 13L20 0 40 13 20 27Z"/><path d="M0 25L20 39 40 25M0 37L20 51 40 37"/>
+ </g>
+ <text x="42" y="104" font-size="25" fill="#e0edf7" font-weight="600">Memory</text>
+ <text x="42" y="132" font-size="20" fill="#a0bbcf">Retrieval &amp; context</text>
+ </g>
+ <!-- Inbound visual -->
+ <g transform="translate(92 454)">
+ <rect width="245" height="151" rx="16" fill="#12263a" stroke="#46637a"/>
+ <g transform="translate(42 25)" fill="none" stroke="#8ed2d7" stroke-width="1.8"><rect width="50" height="37" rx="4"/><circle cx="25" cy="18.5" r="8"/><path d="M25 4V0M25 37V33M0 18H7M43 18H50"/></g>
+ <text x="42" y="104" font-size="25" fill="#e0edf7" font-weight="600">Perception</text>
+ <text x="42" y="132" font-size="20" fill="#a0bbcf">Screen &amp; targets</text>
+ </g>
+ <!-- central primary node -->
+ <circle cx="674" cy="421" r="192" fill="url(#orb)"/>
+ <circle cx="674" cy="421" r="131" fill="#173447" stroke="#4c9aab" stroke-width="1.5"/>
+ <circle cx="674" cy="421" r="104" fill="#0c212e" stroke="#79c8cc" stroke-width="2"/>
+ <g stroke="#8ae3d7" fill="none" stroke-width="1.6">
+ <path d="M631 368L674 342 715 371 711 420 671 447 630 416Z"/><path d="M631 368L674 395 715 371M674 395L671 447M674 342V395M630 416L711 420"/>
+ </g>
+ <g fill="#a4f0df" filter="url(#glow)"><circle cx="631" cy="368" r="5"/><circle cx="674" cy="342" r="5"/><circle cx="715" cy="371" r="5"/><circle cx="711" cy="420" r="5"/><circle cx="671" cy="447" r="5"/><circle cx="630" cy="416" r="5"/><circle cx="674" cy="395" r="7"/></g>
+ <text x="674" y="478" text-anchor="middle" fill="#e6f6ff" font-size="27" font-weight="600">Model &amp; plan</text>
+ <text x="674" y="507" text-anchor="middle" font-size="20" fill="#a1c5cf">Multimodal</text>
+ <!-- execute -->
+ <g transform="translate(905 336)">
+ <rect width="180" height="170" rx="18" fill="#13283a" stroke="#4b778b"/>
+ <path d="M48 59H128M48 59L63 44M48 59L63 74M128 59L113 44M128 59L113 74" fill="none" stroke="#8bded1" stroke-width="2"/>
+ <text x="90" y="116" text-anchor="middle" font-size="26" fill="#e0edf7" font-weight="600">Execute</text>
+ <text x="90" y="145" text-anchor="middle" font-size="19" fill="#a0bbcf">Tools &amp; actions</text>
+ </g>
+ <!-- evidence -->
+ <g transform="translate(1202 336)">
+ <rect width="183" height="170" rx="18" fill="#13283a" stroke="#4b778b"/>
+ <path d="M71 29H104L120 45V86H71Z" fill="none" stroke="#a2e5d9" stroke-width="1.9"/><path d="M103 30V47H120M79 63L89 73 110 53" fill="none" stroke="#a2e5d9" stroke-width="2.3"/>
+ <text x="91" y="116" text-anchor="middle" font-size="26" fill="#e0edf7" font-weight="600">Verify</text>
+ <text x="91" y="145" text-anchor="middle" font-size="19" fill="#a0bbcf">Evidence &amp; receipts</text>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Web interaction effects</title><desc id="desc">A representative spring-and-drag interaction dominates the cover; loading and transitions, scroll and hover examples sit nearby. Adjust damping and release velocity to define a reusable implementation brief. 32 interactive examples in the published catalogue, with illustrative rather than measured trajectories.</desc>
+<defs>
+<radialGradient id="bg" cx=".45" cy=".48" r=".8"><stop stop-color="#172e44"/><stop offset="1" stop-color="#081321"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#65d6c3" stop-opacity=".26"/><stop offset="1" stop-color="#65d6c3" stop-opacity="0"/></radialGradient>
+<linearGradient id="teal"><stop stop-color="#52b6cc"/><stop offset="1" stop-color="#a4edcf"/></linearGradient>
+<linearGradient id="path"><stop stop-color="#4e8ec9" stop-opacity=".25"/><stop offset=".55" stop-color="#73c9d7"/><stop offset="1" stop-color="#a4edcf"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10" fill="none" stroke="#abdeda" stroke-width="1.4"/></marker>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#9bc0e9" stroke-opacity=".028"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="82" y="123" font-size="69" letter-spacing="-2" fill="#eaf4ff" font-weight="650">Web interaction effects</text>
+<text x="85" y="165" font-size="25" fill="#a4b9cc">From visual behavior to implementation.</text>
+<text x="1515" y="125" text-anchor="end" font-size="70" fill="#a5e6df" font-weight="600">32</text>
+<text x="1515" y="158" text-anchor="end" font-size="20" fill="#9ab6c8">Interactive examples</text>
+<!-- Main interaction, open canvas -->
+<g transform="translate(90 249)">
+<text x="0" y="0" font-size="24" fill="#8cdacf" font-weight="600">Spring &amp; drag</text>
+<text x="0" y="36" font-size="19" fill="#94adc4">P04 · Boundary rebound</text>
+<ellipse cx="418" cy="277" rx="356" ry="235" fill="url(#halo)"/>
+<g stroke="#9db8cf" stroke-opacity=".18" fill="none">
+<path d="M40 98V449H825"/><path d="M40 306H825" stroke-dasharray="5 9"/>
+<path d="M40 205H825M40 402H825" stroke-opacity=".09"/>
+</g>
+<path d="M74 406C179 405 181 90 318 96S436 374 550 340 639 268 698 302 759 306 825 306" fill="none" stroke="#70d8ce" stroke-width="11" opacity=".08" filter="url(#glow)"/>
+<path d="M74 406C179 405 181 90 318 96S436 374 550 340 639 268 698 302 759 306 825 306" fill="none" stroke="url(#path)" stroke-width="4.4" marker-end="url(#arrow)"/>
+<g fill="#9be8df"><circle cx="74" cy="406" r="8"/><circle cx="179" cy="220" r="7" opacity=".42"/><circle cx="318" cy="96" r="11" filter="url(#glow)"/><circle cx="550" cy="340" r="7"/><circle cx="698" cy="302" r="5"/></g>
+<!-- Direct manipulation, release and contact motifs -->
+<g transform="translate(492 136)"><rect x="0" y="0" width="320" height="114" rx="16" fill="#0c1b2b" fill-opacity=".66" stroke="#47627b" stroke-opacity=".48"/>
+<path d="M28 72H292" stroke="#546d85" stroke-width="2" stroke-dasharray="5 5"/><circle cx="56" cy="72" r="22" fill="#5d8ca4" opacity=".2"/><circle cx="140" cy="72" r="22" fill="#64a8b5" opacity=".48"/><circle cx="242" cy="72" r="23" fill="url(#teal)" filter="url(#glow)"/>
+<path d="M162 72H202" stroke="#abdeda" stroke-width="2" marker-end="url(#arrow)"/><path d="M292 38V99" stroke="#b6b582" stroke-width="3"/>
+<path d="M278 29Q231 9 196 32" stroke="#a9dcd7" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+</g>
+<g transform="translate(105 472)"><path d="M0 0h80" stroke="#9be2d7" stroke-width="2.5" marker-end="url(#arrow)"/><text x="100" y="6" font-size="23" fill="#b5c6d8">Release · rebound · settle</text></g>
+</g>
+<!-- Secondary interaction families, visually quiet -->
+<g transform="translate(982 239)">
+ <g opacity=".83">
+ <g transform="translate(0 0)"><rect x="0" y="9" width="65" height="71" rx="7" stroke="#5c84a5" fill="#1d354a"/><rect x="8" y="19" width="23" height="18" rx="4" fill="#78bfcf"/><rect x="84" y="0" width="88" height="91" rx="7" stroke="#5c84a5" fill="#183142"/><rect x="94" y="13" width="68" height="40" rx="4" fill="#80c9c5"/><path d="M29 26Q63 -2 94 29" fill="none" stroke="#9ce2dd" stroke-dasharray="5 5" marker-end="url(#arrow)"/><text x="193" y="49" font-size="23" fill="#deedf7">Transitions</text></g>
+ <g transform="translate(0 115)"><rect x="0" y="0" width="172" height="87" rx="7" stroke="#54758c" fill="#193145"/><circle cx="51" cy="27" r="13" fill="#99c8df"/><path d="M6 75L47 38 93 75 132 51 165 75V82H6Z" fill="#72a4b4"/><path d="M145 16V68" stroke="#adddd7" stroke-dasharray="4 4" marker-end="url(#arrow)"/><text x="193" y="49" font-size="23" fill="#deedf7">Scroll</text></g>
+ <g transform="translate(0 230)"><rect x="0" y="0" width="172" height="87" rx="7" stroke="#54758c" stroke-dasharray="5 5" fill="#173044"/><rect x="54" y="26" width="62" height="34" rx="9" fill="#78c5c0"/><g fill="#86e6cf" filter="url(#glow)"><circle cx="42" cy="22" r="3"/><circle cx="41" cy="65" r="3"/><circle cx="85" cy="12" r="3"/><circle cx="132" cy="20" r="2"/><circle cx="137" cy="65" r="3"/><circle cx="86" cy="75" r="2"/></g><path d="M24 54L26 75 33 67 40 76 44 72 38 64 47 61Z" fill="#f3faff"/><text x="193" y="49" font-size="23" fill="#deedf7">Hover</text></g>
+ </g>
+ <path d="M0 351H533" stroke="#43627c" stroke-opacity=".55"/>
+ <text x="0" y="398" font-size="24" fill="#9be5d8" font-weight="bold">Adjust the motion</text>
+ <text x="0" y="446" font-size="22" fill="#dceaf5">Damping</text><text x="533" y="446" text-anchor="end" font-size="22" fill="#9be5d8">1.00</text>
+ <rect x="0" y="458" width="533" height="7" rx="3.5" fill="#29475b"/><rect x="0" y="458" width="238" height="7" rx="3.5" fill="#71b9b4"/><circle cx="238" cy="461.5" r="8" fill="#b4eade"/>
+ <text x="0" y="504" font-size="22" fill="#dceaf5">Release velocity</text><text x="533" y="504" text-anchor="end" font-size="22" fill="#9be5d8">+3.00</text>
+ <rect x="0" y="516" width="533" height="7" rx="3.5" fill="#29475b"/><rect x="0" y="516" width="466" height="7" rx="3.5" fill="#71b9b4"/><circle cx="466" cy="519.5" r="8" fill="#b4eade"/>
+ <text x="0" y="579" font-size="24" font-weight="600" fill="#dceaf5">Describe → Implement</text>
+</g>
+</g>
+</svg>
