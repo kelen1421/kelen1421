@@ -76,6 +76,12 @@ A research stack for continuity and autonomous computer use, connecting percepti
 - **Dynamic vision and continuous actions:** in isolated calibration, recognized target updates took about 40 ms and preplanned click/readback steps averaged 74 ms.
 - **Execution and observability:** real input, observed outcomes, stopping on failure and recording receipts. A native Swift floating panel surfaces local task status.
 
-The independent research modules are still in development. [macOS task progress panel · public release v1.9.6](https://github.com/kelen1421/task-processing-progress-tool/releases/tag/v1.9.6)
+The independent research modules are still in development. [macOS AI Workbench · public source v1.10.2](https://github.com/kelen1421/task-processing-progress-tool/tree/1c3fbc31e13281f06b9d9bcc39a3eb9be849844c)
 
 </details>
+
+### Native macOS build and safe upgrade toolchain
+
+A verifiable build and upgrade workflow for self-developed macOS apps, covering stable app identity, installation transactions and rollback. The public project includes isolated validation and reusable development tools; production replacement requires independent safety gates.
+
+[Source and architecture](https://github.com/kelen1421/mac-native-upgrade)
