@@ -78,9 +78,15 @@ Independent researcher and developer. I build and evaluate methods at the inters
 - **动态视觉与连续操作：** 真实画面识别和轻量跨帧追踪；在隔离校准实验中，已识别目标更新约 40 ms，规划后单步点击与回执平均 74 ms。
 - **执行与可观测性：** 真实输入与结果回读，失败时停止、保留回执；桌面任务状态和完成提醒可通过已公开的 Swift 原生浮窗查看。
 
-相关独立技术模块仍在研发。 [macOS 任务进度面板 · 公开版本 v1.9.6](https://github.com/kelen1421/task-processing-progress-tool/releases/tag/v1.9.6)
+相关独立技术模块仍在研发。 [macOS AI 工作台 · 公开源码 v1.10.2](https://github.com/kelen1421/task-processing-progress-tool/tree/1c3fbc31e13281f06b9d9bcc39a3eb9be849844c)
 
 </details>
+
+### macOS 原生构建与安全升级工具链
+
+面向自研 macOS 应用的可核验构建、身份一致性检查、安装事务与回滚。公开工程包含隔离验证和可复用的开发流程；正式应用覆盖仍需满足独立安全门槛。
+
+[源码与架构](https://github.com/kelen1421/mac-native-upgrade)
 
 <details>
 <summary><strong>其他研究方向</strong></summary>
